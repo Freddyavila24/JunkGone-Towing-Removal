@@ -1,0 +1,699 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Affordable towing and junk removal services throughout Dallas Fort Worth. Car towing, furniture removal, trash removal and property cleanouts. Hablamos Español.">
+
+    <title>DFW Haul | Towing & Junk Removal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+        SERVING ALL DFW &nbsp; • &nbsp; ¡HABLAMOS ESPAÑOL!
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+        <div class="container nav__container">
+
+            <a href="#home" class="logo">
+                DFW <span>HAUL</span>
+                <small>TOWING & JUNK REMOVAL</small>
+            </a>
+
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#service-area">Service Areas</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="tel:+12145550123" class="btn nav__btn">
+                <i class="fa-solid fa-phone"></i>
+                Call Now
+            </a>
+
+            <button class="menu__btn" id="menu-btn"
+                aria-label="Toggle navigation"
+                aria-controls="nav-links"
+                aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+            <div class="container hero__container">
+
+                <div class="hero__content">
+
+                    <p class="eyebrow">
+                        YOUR LOCAL DFW HAULING SERVICE
+                    </p>
+
+                    <h1>
+                        You call.
+                        <span>We haul.</span>
+                    </h1>
+
+                    <p class="hero__description">
+                        From unwanted cars and old furniture to trash
+                        and full property cleanouts. We'll help you
+                        get it out of the way.
+                    </p>
+
+                    <div class="hero__buttons">
+
+                        <a href="tel:+12145550123"
+                            class="btn btn--call">
+                            <i class="fa-solid fa-phone"></i>
+                            Call Now
+                        </a>
+
+                        <a href="sms:+12145550123?body=Hello!%20I%20would%20like%20a%20free%20quote."
+                            class="btn btn--text">
+                            <i class="fa-solid fa-comment-sms"></i>
+                            Text Us
+                        </a>
+
+                        <button class="btn btn--outline quote-btn">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                            Get a Free Quote
+                        </button>
+
+                    </div>
+
+                    <div class="hero__features">
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Affordable Pricing
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Friendly Service
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-circle-check"></i>
+                            Hablamos Español
+                        </span>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+
+        <section class="services section" id="services">
+            <div class="container">
+
+                <div class="section__heading">
+
+                    <p class="eyebrow">WHAT WE DO</p>
+
+                    <h2>We take care of the heavy lifting.</h2>
+
+                    <p>
+                        One call for all your towing and junk removal needs.
+                    </p>
+
+                </div>
+
+                <div class="services__grid">
+
+                    <!-- CAR TOWING -->
+
+                    <article class="service__card">
+
+                        <div class="service__icon">
+                            <i class="fa-solid fa-truck-pickup"></i>
+                        </div>
+
+                        <h3>Car Towing</h3>
+
+                        <p>
+                            Need a vehicle moved? We offer reliable towing
+                            and unwanted car removal throughout DFW.
+                        </p>
+
+                        <button class="service__link quote-btn"
+                            data-service="Car Towing">
+                            Get a Quote
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </article>
+
+                    <!-- FURNITURE REMOVAL -->
+
+                    <article class="service__card">
+
+                        <div class="service__icon">
+                            <i class="fa-solid fa-couch"></i>
+                        </div>
+
+                        <h3>Furniture Removal</h3>
+
+                        <p>
+                            Old couches, mattresses, appliances and
+                            unwanted furniture. We'll haul it away.
+                        </p>
+
+                        <button class="service__link quote-btn"
+                            data-service="Furniture Removal">
+                            Get a Quote
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </article>
+
+                    <!-- TRASH REMOVAL -->
+
+                    <article class="service__card">
+
+                        <div class="service__icon">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </div>
+
+                        <h3>Trash & Debris</h3>
+
+                        <p>
+                            Get rid of unwanted trash, debris and clutter
+                            without having to do the heavy lifting.
+                        </p>
+
+                        <button class="service__link quote-btn"
+                            data-service="Trash and Debris">
+                            Get a Quote
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </article>
+
+                    <!-- PROPERTY CLEANOUTS -->
+
+                    <article class="service__card">
+
+                        <div class="service__icon">
+                            <i class="fa-solid fa-house"></i>
+                        </div>
+
+                        <h3>Property Cleanouts</h3>
+
+                        <p>
+                            Garage, house, apartment and property
+                            cleanouts. No job is too big or too small.
+                        </p>
+
+                        <button class="service__link quote-btn"
+                            data-service="Property Cleanout">
+                            Get a Quote
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT US SECTION -->
+
+        <section class="about section" id="about">
+            <div class="container about__container">
+
+                <div class="about__content">
+
+                    <p class="eyebrow">WHY CHOOSE US</p>
+
+                    <h2>Local. Reliable. Affordable.</h2>
+
+                    <p>
+                        We make towing and junk removal simple.
+                        Whether you're cleaning out your garage,
+                        getting rid of old furniture or need a car
+                        towed, we're ready to help.
+                    </p>
+
+                    <p>
+                        Proudly serving the Dallas–Fort Worth community.
+                        Give us a call or send us a text and let us
+                        take care of the heavy lifting.
+                    </p>
+
+                    <div class="about__buttons">
+
+                        <a href="tel:+12145550123" class="btn">
+                            <i class="fa-solid fa-phone"></i>
+                            Call Us Today
+                        </a>
+
+                        <a href="sms:+12145550123"
+                            class="btn btn--text">
+                            <i class="fa-solid fa-comment-sms"></i>
+                            Text Us
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="about__features">
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-dollar-sign"></i>
+
+                        <div>
+                            <h3>Affordable Pricing</h3>
+                            <p>Fair and straightforward quotes.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-truck-fast"></i>
+
+                        <div>
+                            <h3>Reliable Service</h3>
+                            <p>Helping you get the job done.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <div>
+                            <h3>Locally Serving DFW</h3>
+                            <p>Dallas, Fort Worth and surrounding areas.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <i class="fa-solid fa-comments"></i>
+
+                        <div>
+                            <h3>¡Hablamos Español!</h3>
+                            <p>Service in English and Spanish.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICE AREAS -->
+
+        <section class="service-area section" id="service-area">
+            <div class="container">
+
+                <div class="section__heading">
+
+                    <p class="eyebrow">
+                        LOCALLY SERVING NORTH TEXAS
+                    </p>
+
+                    <h2>All across DFW.</h2>
+
+                    <p>
+                        Proudly serving Dallas, Fort Worth
+                        and surrounding communities.
+                    </p>
+
+                </div>
+
+                <div class="cities">
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Dallas
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Fort Worth
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Garland
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Mesquite
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Plano
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Richardson
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Irving
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Arlington
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Grand Prairie
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Carrollton
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Frisco
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        McKinney
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Rowlett
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Rockwall
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Surrounding Areas
+                    </span>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact section" id="contact">
+            <div class="container">
+
+                <p class="contact__eyebrow">
+                    LET'S GET TO WORK
+                </p>
+
+                <h2>Ready to get rid of your junk?</h2>
+
+                <p class="contact__description">
+                    Tell us what you need hauled away.
+                    We'll take it from there.
+                </p>
+
+                <a href="tel:+12145550123" class="contact__number">
+                    <i class="fa-solid fa-phone"></i>
+                    (214) 555-0123
+                </a>
+
+                <div class="contact__buttons">
+
+                    <a href="tel:+12145550123"
+                        class="btn btn--dark">
+                        <i class="fa-solid fa-phone"></i>
+                        Call Now
+                    </a>
+
+                    <a href="sms:+12145550123?body=Hello!%20I%20would%20like%20a%20free%20quote."
+                        class="btn btn--text">
+                        <i class="fa-solid fa-comment-sms"></i>
+                        Text Us
+                    </a>
+
+                    <button class="btn btn--contact-outline quote-btn">
+                        <i class="fa-solid fa-clipboard-list"></i>
+                        Request a Free Quote
+                    </button>
+
+                </div>
+
+                <p class="spanish">¡Hablamos Español!</p>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- QUOTE MODAL -->
+
+    <dialog class="modal" id="quote-modal"
+        aria-labelledby="quote-title">
+
+        <button class="modal__close" id="close-modal"
+            aria-label="Close quote form">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2 id="quote-title">Request a Free Quote</h2>
+
+        <p>Tell us a little about what you need.</p>
+
+        <form id="quote-form">
+
+            <div class="form__group">
+
+                <label for="name">Full Name</label>
+
+                <input type="text" id="name"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="Your name" required>
+
+            </div>
+
+            <div class="form__group">
+
+                <label for="phone">Phone Number</label>
+
+                <input type="tel" id="phone"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="Your phone number" required>
+
+            </div>
+
+            <div class="form__group">
+
+                <label for="service">Service Needed</label>
+
+                <select id="service" name="service" required>
+
+                    <option value="">Select a service</option>
+
+                    <option value="Car Towing">
+                        Car Towing
+                    </option>
+
+                    <option value="Furniture Removal">
+                        Furniture Removal
+                    </option>
+
+                    <option value="Trash and Debris">
+                        Trash & Debris
+                    </option>
+
+                    <option value="Property Cleanout">
+                        Property Cleanout
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="form__group">
+
+                <label for="location">City or ZIP Code</label>
+
+                <input type="text" id="location"
+                    name="location"
+                    placeholder="Your location" required>
+
+            </div>
+
+            <div class="form__group">
+
+                <label for="message">Tell Us About the Job</label>
+
+                <textarea id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="What do you need removed?"></textarea>
+
+            </div>
+
+            <button type="submit" class="btn form__btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                Request Quote
+            </button>
+
+            <p id="form-message" role="status"></p>
+
+        </form>
+
+    </dialog>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer__container">
+
+                <div class="footer__brand">
+
+                    <a href="#home" class="logo">
+                        DFW <span>HAUL</span>
+                        <small>TOWING & JUNK REMOVAL</small>
+                    </a>
+
+                    <p>
+                        Your local towing and junk removal service.
+                        Proudly serving all of DFW.
+                    </p>
+
+                </div>
+
+                <div class="footer__links">
+
+                    <h3>Quick Links</h3>
+
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#about">About Us</a>
+                    <a href="#service-area">Service Areas</a>
+
+                </div>
+
+                <div class="footer__links">
+
+                    <h3>Our Services</h3>
+
+                    <a href="#services">Car Towing</a>
+                    <a href="#services">Furniture Removal</a>
+                    <a href="#services">Trash & Debris</a>
+                    <a href="#services">Property Cleanouts</a>
+
+                </div>
+
+                <div class="footer__links">
+
+                    <h3>Contact Us</h3>
+
+                    <a href="tel:+12145550123">
+                        <i class="fa-solid fa-phone"></i>
+                        (214) 555-0123
+                    </a>
+
+                    <a href="sms:+12145550123">
+                        <i class="fa-solid fa-comment-sms"></i>
+                        Send Us a Text
+                    </a>
+
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Dallas–Fort Worth, TX
+                    </p>
+
+                    <p class="footer__spanish">
+                        ¡Hablamos Español!
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+
+                <p>
+                    &copy; <span id="year"></span> DFW Haul.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- FLOATING CONTACT BUTTONS -->
+
+    <div class="floating__contact">
+
+        <a href="tel:+12145550123"
+            class="floating__btn floating__call"
+            aria-label="Call us now"
+            title="Call Now">
+
+            <i class="fa-solid fa-phone"></i>
+
+        </a>
+
+        <a href="sms:+12145550123?body=Hello!%20I%20would%20like%20a%20free%20quote."
+            class="floating__btn floating__text"
+            aria-label="Send us a text message"
+            title="Text Us">
+
+            <i class="fa-solid fa-comment-sms"></i>
+
+        </a>
+
+    </div>
+
+</body>
+</html>
